@@ -9,6 +9,7 @@ import { LoungeShowcase } from './components/LoungeShowcase';
 import { MenuSection } from './components/MenuSection';
 import { Navbar } from './components/Navbar';
 import { RoomsSection } from './components/RoomsSection';
+import { StorySection } from './components/StorySection';
 import { SITE_META } from './data/hotelData';
 
 const BookingModal = lazy(() => import('./components/BookingModal'));
@@ -31,6 +32,7 @@ export function App() {
       <main>
         <HeroSection onOpenBooking={(tab) => openBooking(tab)} />
         <LoungeShowcase onOpenBooking={(tab) => openBooking(tab)} />
+        <StorySection />
         <GallerySection />
         <MenuSection onOpenBooking={(tab) => openBooking(tab)} />
         <RoomsSection onOpenBooking={(tab, room) => openBooking(tab, room)} />

@@ -48,7 +48,7 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
             />
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#fd8019]/40 bg-[#1d191e]/90 px-3.5 py-1.5 text-xs font-medium text-[#ffb978] backdrop-blur-sm">
               <MapPin className="h-3.5 w-3.5 text-[#fd8019]" aria-hidden="true" />
-              <span>Near MS Dhoni&apos;s Farm House · Simlia, Ratu, Ranchi · Est. 2022</span>
+              <span>Near MS Dhoni&apos;s Farm House · Simlia, Ratu, Ranchi · Est. {SITE_META.established}</span>
             </div>
           </div>
 

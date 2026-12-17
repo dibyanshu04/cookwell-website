@@ -28,7 +28,9 @@ export const SITE_META = {
   brandName: 'Cookwell Hotel & Restaurant',
   loungeName: 'Pie of Sky Lounge',
   fullName: 'Cookwell Hotel & Restaurant | Sidharth Kumar',
-  established: 2022,
+  established: 2013,
+  founder: 'Sidarth Kumar',
+  inauguratedBy: 'Arjun Munda',
   tagline:
     'Multi-cuisine family restaurant, open-air rooftop lounge ("Pie of Sky"), boutique hotel accommodations, and indoor banquet hall under one roof.',
   cityLabel: 'Simlia, Ratu • Ranchi',
