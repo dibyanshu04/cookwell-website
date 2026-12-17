@@ -34,23 +34,12 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
         />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 pb-12 pt-12 sm:px-6 sm:pb-16 sm:pt-16 lg:px-8 lg:pb-20 lg:pt-20">
+      <div className="mx-auto max-w-7xl px-4 pb-12 pt-10 sm:px-6 sm:pb-16 sm:pt-16 lg:px-8 lg:pb-20 lg:pt-20">
         <div className="max-w-3xl">
-          <div className="mb-5 flex flex-wrap items-center gap-4">
-            <img
-              src="/images/cookwell-logo.webp"
-              alt="Cookwell Hotel Royal HC Monogram"
-              width={520}
-              height={175}
-              loading="eager"
-              decoding="async"
-              className="h-14 w-auto object-contain sm:h-16"
-            />
-            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#fd8019]/40 bg-[#1d191e]/90 px-3.5 py-1.5 text-xs font-medium text-[#ffb978] backdrop-blur-sm">
-              <MapPin className="h-3.5 w-3.5 text-[#fd8019]" aria-hidden="true" />
-              <span>Near MS Dhoni&apos;s Farm House · Simlia, Ratu, Ranchi · Est. {SITE_META.established}</span>
-            </div>
-          </div>
+          <p className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#fd8019]">
+            <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Simlia, Ratu · Ranchi · Est. {SITE_META.established}</span>
+          </p>
 
           <h1 className="font-display text-4xl font-semibold leading-[1.06] tracking-tight text-[#f8f3eb] sm:text-5xl lg:text-6xl">
             Cookwell Hotel &amp;{' '}
