@@ -11,16 +11,25 @@ interface BookingModalProps {
   onClose: () => void;
 }
 
+function getTodayLocalDate(): string {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
 export default function BookingModal({
   isOpen,
   initialTab,
   presetRoom,
   onClose,
 }: BookingModalProps) {
+  const today = getTodayLocalDate();
   const [tab, setTab] = useState<BookingTab>(initialTab);
   const [guestName, setGuestName] = useState('');
   const [guestPhone, setGuestPhone] = useState('');
-  const [date, setDate] = useState('');
+  const [date, setDate] = useState(today);
   const [guests, setGuests] = useState(initialTab === 'banquet' ? '40' : '2');
   const [seatingArea, setSeatingArea] = useState('Indoor Family Restaurant');
   const [timeSlot, setTimeSlot] = useState('7:30 PM');
@@ -264,9 +273,10 @@ export default function BookingModal({
               </span>
               <input
                 type="date"
+                min={today}
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] [color-scheme:dark] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
             </label>
             <label className="block">

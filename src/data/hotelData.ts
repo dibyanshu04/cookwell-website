@@ -32,7 +32,7 @@ export const SITE_META = {
   founder: 'Sidharth Kumar',
   inauguratedBy: 'Arjun Munda',
   tagline:
-    'Multi-cuisine family restaurant, boutique hotel accommodations, and indoor AC banquet hall under one roof — with our Rooftop Lounge & Bar (Pie of Sky) coming soon.',
+    'Multi-cuisine family restaurant, open-air rooftop lounge ("Pie of Sky"), boutique hotel accommodations, and indoor banquet hall under one roof.',
   cityLabel: 'Simlia, Ratu • Ranchi',
   address:
     "Ground Floor, 1st Floor & 2nd Floor, Ranchi Ring Road (NH 39), Near MS Dhoni's Farm House, Simlia (Simaliya), Ratu, Ranchi, Jharkhand 835222",
@@ -88,9 +88,9 @@ export const OPERATING_HOURS = [
     note: 'Open daily (Monday – Sunday)',
   },
   {
-    title: 'Pie of Sky Rooftop Lounge & Bar',
-    hours: 'Coming Soon',
-    note: 'Rooftop Lounge & Bar launching soon — indoor dining open 7 AM – 11 PM',
+    title: 'Pie of Sky Rooftop Lounge',
+    hours: '10:00 AM – 11:00 PM',
+    note: 'Open-air seating, sizzlers & Sunday DJ nights',
   },
   {
     title: 'Zomato Delivery Window',
@@ -106,7 +106,7 @@ export const OPERATING_HOURS = [
 
 export const SERVICE_MODES = [
   'Indoor Family Dining',
-  'Rooftop Lounge & Bar (Coming Soon)',
+  'Rooftop Open-Air Seating',
   'Takeaway',
   'Direct Delivery',
   'No-Contact Delivery',
@@ -172,7 +172,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       'Larger family-friendly layout',
       'Infants (0–5) & kids (6–17) stay free',
       'High chairs & changing tables on site',
-      'Direct access to indoor family restaurant & banquet',
+      'Direct access to family restaurant & rooftop',
     ],
     image: '/images/hotel-suite.webp',
     imageAlt: 'Spacious Family Suite accommodation at Cookwell Hotel',
