@@ -180,8 +180,8 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#b7afa4] sm:text-base">
               Approximate dining cost{' '}
               <span className="font-semibold text-[#f6f1ea]">{SITE_META.diningCostForTwo}</span>.
-              Available for indoor family dining, Pie of Sky rooftop seating, takeaway, and
-              Zomato online delivery (8:00 AM – 10:30 PM).
+              Available for indoor family dining, takeaway, direct delivery, and Zomato
+              online delivery (8:00 AM – 10:30 PM). Rooftop Lounge &amp; Bar coming soon.
             </p>
           </div>
 

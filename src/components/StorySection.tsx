@@ -10,12 +10,12 @@ const MILESTONES = [
   {
     icon: UserCheck,
     label: 'Founder & Visionary',
-    detail: 'Led by Sidarth Kumar with a focus on warm Jharkhand hospitality',
+    detail: 'Led by Sidharth Kumar with a focus on warm Jharkhand hospitality',
   },
   {
     icon: Building2,
     label: 'Three-Floor Landmark',
-    detail: 'Family dining, 1,200 sq. ft. AC banquet, boutique suites & Pie of Sky rooftop',
+    detail: 'Family dining, 1,200 sq. ft. AC banquet, boutique suites & upcoming Rooftop Lounge & Bar',
   },
   {
     icon: Award,
@@ -60,7 +60,7 @@ export function StorySection() {
               Our Story · Since {SITE_META.established}
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#f8f3eb] sm:text-4xl lg:text-5xl">
-              From a Ring Road Kitchen to Ranchi&apos;s Rooftop Address
+              From a Ring Road Kitchen to a Complete Hospitality Destination
             </h2>
 
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-[#cfc7bc] sm:text-base">
@@ -74,12 +74,13 @@ export function StorySection() {
               </p>
               <p>
                 Behind that consistency is founder{' '}
-                <strong className="text-[#f6f1ea]">Sidarth Kumar</strong>, whose vision was
+                <strong className="text-[#f6f1ea]">Sidharth Kumar</strong>, whose vision was
                 simple: bring the warmth of a Jharkhand home kitchen together with the polish of
                 a modern city hotel. Under his stewardship, Cookwell expanded upward across three
                 floors—pairing homestyle classics like <em>Desi Chicken Dehati</em> and handi
                 biryanis with boutique air-conditioned suites, an 80-guest indoor banquet hall,
-                and the open-air <strong className="text-[#fd8019]">Pie of Sky Lounge</strong>.
+                and the upcoming{' '}
+                <strong className="text-[#fd8019]">Pie of Sky Rooftop Lounge &amp; Bar</strong>.
               </p>
             </div>
 

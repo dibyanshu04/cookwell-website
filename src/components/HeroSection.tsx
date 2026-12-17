@@ -58,8 +58,8 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
           </h1>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#d6cdc6] sm:text-lg">
-            {SITE_META.tagline} Experience sizzling open-air evenings, live music,
-            and Sunday DJ nights on Ranchi Ring Road (NH 39).
+            {SITE_META.tagline} Enjoy freshly prepared multi-cuisine dining, cast-iron
+            sizzlers, and warm hospitality on Ranchi Ring Road (NH 39).
           </p>
 
           <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
@@ -68,7 +68,7 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
               onClick={() => onOpenBooking('table')}
               className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#fd8019] px-6 py-3.5 text-sm font-semibold text-[#141116] shadow-lg shadow-[#fd8019]/20 transition hover:bg-[#ff9a42] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f6f1ea] sm:w-auto"
             >
-              <span>Reserve Rooftop Table</span>
+              <span>Reserve a Table</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </button>
 
@@ -122,7 +122,7 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
               <p className="mt-0.5 text-xs font-semibold text-[#f6f1ea] sm:text-sm">
                 7:00 AM – 11:00 PM
               </p>
-              <p className="text-[11px] text-[#aba2a8]">Rooftop 10 AM – 11 PM</p>
+              <p className="text-[11px] text-[#aba2a8]">Rooftop &amp; Bar Coming Soon</p>
             </div>
             <div className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.05] text-[#fd8019] sm:flex">
               <Clock className="h-4 w-4" aria-hidden="true" />

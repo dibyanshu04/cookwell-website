@@ -56,7 +56,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     id: 'specials-sizzlers',
     title: 'Cookwell Special Dishes & Sizzlers',
     shortTitle: 'Specials & Sizzlers',
-    subtitle: 'Pie of Sky rooftop favorites, smoky cast-iron sizzlers, and global lounge plates',
+    subtitle: 'House favorite cast-iron sizzlers, grills, and global lounge plates',
     badge: 'Lounge Favorites',
     image: '/images/menu/specials-sizzlers.webp',
     imageAlt: 'Cookwell special grilled platter and sizzler dish with sautéed vegetables and sauce',
@@ -681,10 +681,10 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     id: 'beverages-shakes',
     title: 'Beverages & Shakes',
     shortTitle: 'Mocktails & Shakes',
-    subtitle: 'Chilled Pie of Sky mocktails, coolers, traditional lassi & thick café shakes',
-    badge: 'Rooftop Coolers',
+    subtitle: 'Chilled mocktails, coolers, traditional lassi & thick café shakes',
+    badge: 'Coolers & Shakes',
     image: '/images/biryani-mocktails.webp',
-    imageAlt: 'Pie of Sky chilled Blue Lagoon and Virgin Mojito rooftop coolers',
+    imageAlt: 'Chilled Blue Lagoon and Virgin Mojito mocktail coolers',
     items: makeItems(
       'beverages-shakes',
       [

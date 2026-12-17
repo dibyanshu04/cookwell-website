@@ -13,17 +13,19 @@ export function LoungeShowcase({ onOpenBooking }: LoungeShowcaseProps) {
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#fd8019]">
-              Pie of Sky Lounge &amp; Family Restaurant
+              Family Restaurant &amp; Pie of Sky Lounge
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#f8f3eb] sm:text-4xl lg:text-5xl">
-              Three Floors of Dining, Sizzlers &amp; Open-Air Evenings
+              Three Floors of Dining, Sizzlers &amp; Hospitality
             </h2>
           </div>
           <p className="text-sm leading-relaxed text-[#b7afa4] lg:col-span-5 sm:text-base">
-            Spanning Ground, 1st &amp; 2nd Floors on NH 39 — step seamlessly from our
-            indoor family dining room to Ranchi&apos;s open-air{' '}
-            <span className="font-medium text-[#f4efe6]">Pie of Sky</span> terrace for
-            cast-iron sizzlers, live music, and Sunday DJ nights.
+            Spanning Ground, 1st &amp; 2nd Floors on NH 39 — enjoy our indoor family
+            dining room today, with our{' '}
+            <span className="font-medium text-[#fd8019]">
+              Pie of Sky Rooftop Lounge &amp; Bar coming soon
+            </span>
+            .
           </p>
         </div>
 
@@ -39,17 +41,17 @@ export function LoungeShowcase({ onOpenBooking }: LoungeShowcaseProps) {
                 decoding="async"
                 className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1d191e] via-[#1d191e]/60 to-transparent p-6 pt-16">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#fd8019]/40 bg-[#141116]/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#ff9a42]">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1d191e] via-[#1d191e]/75 to-transparent p-6 pt-16">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#fd8019]/50 bg-[#141116]/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#ff9a42]">
                   <Flame className="h-3.5 w-3.5" aria-hidden="true" />
-                  Signature Sizzlers &amp; Grills
+                  Coming Soon · Rooftop Lounge &amp; Bar
                 </span>
                 <h3 className="mt-2.5 font-display text-2xl font-semibold text-[#f8f3eb]">
-                  Pie of Sky Open-Air Terrace
+                  Pie of Sky — Rooftop Lounge &amp; Bar (Coming Soon)
                 </h3>
                 <p className="mt-1 text-sm text-[#c8c0b5]">
-                  Open 10:00 AM – 11:00 PM · Cottage Cheese &amp; Chinese Sizzlers, Butter
-                  Garlic Prawns, Tandoori Platters &amp; Sunday DJ Nights.
+                  Launching soon above Cookwell Hotel with signature sizzlers, craft bar
+                  selections, live music &amp; weekend evenings.
                 </p>
               </div>
             </div>
@@ -106,7 +108,7 @@ export function LoungeShowcase({ onOpenBooking }: LoungeShowcaseProps) {
               className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full border border-[#fd8019]/45 bg-[#fd8019]/10 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#ffb978] transition hover:bg-[#fd8019] hover:text-[#141116]"
             >
               <Music className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Book Weekend / DJ Night Table</span>
+              <span>Reserve Family Dining Table</span>
             </button>
           </div>
 

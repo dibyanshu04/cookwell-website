@@ -22,7 +22,7 @@ export default function BookingModal({
   const [guestPhone, setGuestPhone] = useState('');
   const [date, setDate] = useState('');
   const [guests, setGuests] = useState(initialTab === 'banquet' ? '40' : '2');
-  const [seatingArea, setSeatingArea] = useState('Pie of Sky Rooftop Lounge');
+  const [seatingArea, setSeatingArea] = useState('Indoor Family Restaurant');
   const [timeSlot, setTimeSlot] = useState('7:30 PM');
   const [roomType, setRoomType] = useState(presetRoom || ROOM_CATEGORIES[0].name);
   const [nights, setNights] = useState('1');
@@ -192,9 +192,9 @@ export default function BookingModal({
                   onChange={(e) => setSeatingArea(e.target.value)}
                   className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
                 >
-                  <option>Pie of Sky Rooftop Lounge</option>
                   <option>Indoor Family Restaurant</option>
                   <option>Takeaway / Direct Delivery</option>
+                  <option>Rooftop Lounge &amp; Bar (Coming Soon — Notify Me)</option>
                 </select>
               </label>
               <label className="block">
@@ -293,7 +293,7 @@ export default function BookingModal({
               placeholder={
                 tab === 'banquet'
                   ? 'e.g., Veg + Non-Veg buffet setup, cake table...'
-                  : 'e.g., Corner rooftop table, extra bed request...'
+                  : 'e.g., Family table for 4, birthday setup, extra bed request...'
               }
               className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2 text-base text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none sm:text-sm"
             />
