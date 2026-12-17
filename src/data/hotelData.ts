@@ -57,7 +57,7 @@ export const SITE_META = {
     { label: 'Ranchi Railway Station', distance: '~14 km' },
   ],
   diningCostForTwo: '₹600 – ₹1,000 for two',
-  roomStartingRate: '₹1,349 – ₹1,739 / night',
+  roomStartingRate: '₹1,499 – ₹2,499 / night',
 } as const;
 
 export const RATINGS: RatingBadge[] = [
@@ -129,7 +129,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     subtitle: 'Smart boutique comfort',
     occupancy: 'Max 2 adults (up to 3 guests total)',
     bedding: 'Double Bed · Air-Conditioned',
-    startingRate: 'From ₹1,349 / night',
+    startingRate: 'From ₹1,499 / night',
     description:
       'Air-conditioned double-bed sanctuary featuring marble/tile flooring, rainfall shower, work desk, and 25+ Mbps Wi-Fi for transit and leisure guests.',
     highlights: [
@@ -138,8 +138,8 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       'Rainfall showerhead & toiletries',
       'Complimentary bottled water & kettle',
     ],
-    image: '/images/hotel-suite.webp',
-    imageAlt: 'Deluxe boutique hotel room interior with warm lighting at Cookwell Hotel',
+    image: '/images/room-deluxe.webp',
+    imageAlt: 'Deluxe air-conditioned room with double bed at Cookwell Hotel',
   },
   {
     id: 'executive-suite',
@@ -147,7 +147,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     subtitle: 'Upgraded suite experience',
     occupancy: 'Ideal for business & extended stays',
     bedding: 'Upgraded Suite · Dedicated Seating',
-    startingRate: 'From ₹1,549 / night',
+    startingRate: 'From ₹1,999 / night',
     description:
       'Upgraded suite accommodation offering expanded lounge seating, a dedicated work desk, in-room tea/coffee station, and serene Ring Road convenience.',
     highlights: [
@@ -156,8 +156,8 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       '25+ Mbps Wi-Fi & cable LCD TV',
       'Locker/safe & daily housekeeping',
     ],
-    image: '/images/hotel-suite.webp',
-    imageAlt: 'Executive Suite at Cookwell Hotel Ranchi with dark walnut wood and brass lights',
+    image: '/images/room-suite-lounge.webp',
+    imageAlt: 'Executive Suite lounge seating area at Cookwell Hotel Ranchi',
   },
   {
     id: 'family-suite',
@@ -165,17 +165,17 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     subtitle: 'Tailored for families & groups',
     occupancy: 'Spacious family layout · Kids stay free (existing bedding)',
     bedding: 'Expanded Family Layout · Extra Bed Optional',
-    startingRate: 'Up to ₹1,739+ / night',
+    startingRate: 'From ₹2,499 / night',
     description:
       'Thoughtfully proportioned for families visiting Ranchi or attending weddings and banquets in-house, with baby-friendly property amenities downstairs.',
     highlights: [
       'Larger family-friendly layout',
       'Infants (0–5) & kids (6–17) stay free',
       'High chairs & changing tables on site',
-      'Direct access to family restaurant & rooftop',
+      'Direct access to indoor family restaurant & banquet',
     ],
-    image: '/images/hotel-suite.webp',
-    imageAlt: 'Spacious Family Suite accommodation at Cookwell Hotel',
+    image: '/images/room-corridor.webp',
+    imageAlt: 'Cookwell Hotel boutique family suite wing and corridor',
   },
 ];
 

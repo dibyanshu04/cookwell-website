@@ -74,7 +74,7 @@ export function HeroSection({ onOpenBooking }: HeroSectionProps) {
               onClick={() => onOpenBooking('room')}
               className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-[#fd8019]/35 bg-transparent px-5 py-3.5 text-sm font-medium text-[#ffb978] transition hover:bg-[#fd8019]/10 sm:w-auto"
             >
-              <span>Book Rooms · From ₹1,349</span>
+              <span>Book Rooms · From ₹1,499</span>
             </button>
           </div>
         </div>

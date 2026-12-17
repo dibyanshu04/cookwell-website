@@ -126,6 +126,11 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
   const [showAllCategories, setShowAllCategories] = useState(false);
   const [filterMode, setFilterMode] = useState<FilterMode>('all');
   const [query, setQuery] = useState('');
+  const [expandedCategories, setExpandedCategories] = useState<Record<string, boolean>>({});
+
+  const toggleCategoryExpand = (categoryId: string) => {
+    setExpandedCategories((prev) => ({ ...prev, [categoryId]: !prev[categoryId] }));
+  };
 
   const trimmedQuery = query.trim().toLowerCase();
   const isSearching = trimmedQuery.length > 0;
@@ -377,10 +382,10 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                   key={category.id}
                   className="overflow-hidden rounded-3xl border border-white/[0.09] bg-[#19151b] shadow-xl shadow-black/25"
                 >
-                  <div className="grid lg:grid-cols-12">
+                  <div className="grid items-start lg:grid-cols-12">
                     {/* Large Visual Showcase Side */}
-                    <div className="relative flex flex-col justify-end overflow-hidden bg-[#141116] lg:col-span-5">
-                      <div className="relative aspect-[16/10] w-full sm:aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[400px]">
+                    <div className="relative flex flex-col justify-end overflow-hidden bg-[#141116] lg:sticky lg:top-24 lg:col-span-5">
+                      <div className="relative aspect-[16/10] w-full sm:aspect-[4/3]">
                         <img
                           src={category.image}
                           alt={category.imageAlt}
@@ -434,7 +439,10 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                     {/* Structured Dish Grid Side */}
                     <div className="p-5 sm:p-7 lg:col-span-7">
                       <ul className="grid gap-3 sm:grid-cols-2">
-                        {category.items.map((item) => (
+                        {(isSearching || expandedCategories[category.id]
+                          ? category.items
+                          : category.items.slice(0, 12)
+                        ).map((item) => (
                           <li
                             key={item.id}
                             className={`flex items-start justify-between gap-3 rounded-2xl border px-4 py-3.5 transition ${
@@ -477,6 +485,19 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                           </li>
                         ))}
                       </ul>
+                      {!isSearching && category.items.length > 12 && (
+                        <div className="mt-5 flex justify-center border-t border-white/[0.06] pt-4">
+                          <button
+                            type="button"
+                            onClick={() => toggleCategoryExpand(category.id)}
+                            className="cursor-pointer rounded-full border border-[#fd8019]/45 bg-[#fd8019]/10 px-5 py-2 text-xs font-semibold text-[#ffb978] transition hover:bg-[#fd8019] hover:text-[#141116]"
+                          >
+                            {expandedCategories[category.id]
+                              ? 'Show fewer dishes'
+                              : `Show all ${category.items.length} dishes in ${category.shortTitle}`}
+                          </button>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </article>
