@@ -207,7 +207,7 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
         </div>
 
         {/* Visual Featured Signatures Strip */}
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-5 lg:grid-cols-4">
           {FEATURED_VISUAL_CARDS.map((card) => {
             const isCurrent = activeCategoryId === card.categoryId && !showAllCategories;
             return (
@@ -215,7 +215,7 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                 key={card.categoryId}
                 type="button"
                 onClick={() => handleSelectVisualCategory(card.categoryId)}
-                className={`group relative flex cursor-pointer flex-col overflow-hidden rounded-3xl border text-left transition duration-300 ${
+                className={`group relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border text-left transition duration-300 sm:rounded-3xl ${
                   isCurrent
                     ? 'border-[#fd8019] bg-[#211c23] shadow-lg shadow-[#fd8019]/10'
                     : 'border-white/[0.09] bg-[#1d191e] hover:border-[#fd8019]/55'
@@ -235,15 +235,17 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                     className="absolute inset-0 bg-gradient-to-t from-[#1d191e] via-[#1d191e]/25 to-transparent"
                     aria-hidden="true"
                   />
-                  <span className="absolute right-3 top-3 inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-[#141116]/75 text-[#ffb978] backdrop-blur-sm transition group-hover:bg-[#fd8019] group-hover:text-[#141116]">
-                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  <span className="absolute right-2.5 top-2.5 inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-[#141116]/75 text-[#ffb978] backdrop-blur-sm transition group-hover:bg-[#fd8019] group-hover:text-[#141116] sm:right-3 sm:top-3 sm:h-8 sm:w-8">
+                    <ArrowUpRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                   </span>
                 </div>
-                <div className="p-4 pt-2">
-                  <h3 className="font-display text-xl font-semibold text-[#f8f3eb]">
+                <div className="p-3 pt-1.5 sm:p-4 sm:pt-2">
+                  <h3 className="font-display text-base font-semibold leading-snug text-[#f8f3eb] sm:text-xl">
                     {card.title}
                   </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#b7afa4]">{card.caption}</p>
+                  <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-[#b7afa4] sm:text-xs">
+                    {card.caption}
+                  </p>
                 </div>
               </button>
             );
@@ -267,7 +269,7 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search 269 dishes: Sizzler, Dehati, Biryani, Momo, Naan..."
                 aria-label="Search full menu"
-                className="w-full rounded-full border border-white/10 bg-[#141116] py-2.5 pl-10 pr-10 text-sm text-[#f6f1ea] placeholder:text-[#7f786e] focus:border-[#fd8019] focus:outline-none"
+                className="w-full rounded-full border border-white/10 bg-[#141116] py-2.5 pl-10 pr-10 text-base text-[#f6f1ea] placeholder:text-[#7f786e] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
               {isSearching && (
                 <button
@@ -378,7 +380,7 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                   <div className="grid lg:grid-cols-12">
                     {/* Large Visual Showcase Side */}
                     <div className="relative flex flex-col justify-end overflow-hidden bg-[#141116] lg:col-span-5">
-                      <div className="relative aspect-[4/3] w-full lg:aspect-auto lg:h-full lg:min-h-[380px]">
+                      <div className="relative aspect-[16/10] w-full sm:aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[400px]">
                         <img
                           src={category.image}
                           alt={category.imageAlt}
@@ -389,12 +391,12 @@ export function MenuSection({ onOpenBooking }: MenuSectionProps) {
                           className="h-full w-full object-cover"
                         />
                         <div
-                          className="absolute inset-0 bg-gradient-to-t from-[#141116] via-[#141116]/55 to-[#141116]/15"
+                          className="absolute inset-0 bg-gradient-to-t from-[#141116] via-[#141116]/40 to-transparent lg:via-[#141116]/60 lg:to-[#141116]/15"
                           aria-hidden="true"
                         />
                       </div>
 
-                      <div className="relative z-10 -mt-36 p-6 sm:-mt-40 sm:p-7 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
+                      <div className="relative z-10 border-b border-white/[0.06] bg-[#141116] p-5 sm:p-7 lg:absolute lg:inset-x-0 lg:bottom-0 lg:border-b-0 lg:bg-transparent">
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="rounded-full border border-[#fd8019]/50 bg-[#141116]/85 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#ffb978] backdrop-blur-sm">
                             {category.items.length}{' '}

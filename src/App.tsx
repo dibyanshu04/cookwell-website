@@ -26,7 +26,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#141116] text-[#f4efe6]">
+    <div className="min-h-screen overflow-x-clip bg-[#141116] text-[#f4efe6]">
       <Navbar onOpenBooking={(tab) => openBooking(tab)} />
 
       <main>
@@ -42,7 +42,7 @@ export function App() {
       <ContactFooter onOpenBooking={(tab) => openBooking(tab)} />
 
       {/* Mobile Sticky Action Bar for Instant Booking & Call */}
-      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-white/10 bg-[#141116]/95 px-4 py-2.5 backdrop-blur-md md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-white/10 bg-[#141116]/95 px-4 pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] backdrop-blur-md md:hidden">
         <a
           href={SITE_META.phones[0].href}
           className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] py-2.5 text-xs font-semibold text-[#f4efe6]"

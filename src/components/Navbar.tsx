@@ -9,6 +9,8 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { label: 'Pie of Sky', href: '#lounge' },
+  { label: 'Our Story', href: '#story' },
+  { label: 'Gallery', href: '#gallery' },
   { label: 'Menu', href: '#menu' },
   { label: 'Stay & Suites', href: '#rooms' },
   { label: 'Banquet', href: '#banquet' },
@@ -32,13 +34,13 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
             height={175}
             loading="eager"
             decoding="async"
-            className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-10"
+            className="h-8 w-auto shrink-0 object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-10"
           />
-          <div className="border-l border-white/10 pl-3 leading-tight">
-            <span className="block font-display text-lg font-semibold tracking-wide text-[#f6f1ea] sm:text-xl">
+          <div className="border-l border-white/10 pl-2.5 leading-tight sm:pl-3">
+            <span className="block font-display text-base font-semibold tracking-wide text-[#f6f1ea] sm:text-xl">
               Hotel <span className="text-[#fd8019]">Cookwell</span>
             </span>
-            <span className="block text-[10px] font-medium uppercase tracking-[0.2em] text-[#aba2a8]">
+            <span className="block text-[9px] font-medium uppercase tracking-[0.16em] text-[#aba2a8] sm:text-[10px] sm:tracking-[0.2em]">
               Pie of Sky Lounge · Ranchi
             </span>
           </div>

@@ -18,6 +18,11 @@
     background-color: #141116;
     color: #f6f1ea;
     scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
   }
 
   h1,

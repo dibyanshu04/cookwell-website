@@ -22,22 +22,22 @@ export function BanquetSection({ onOpenBooking }: BanquetSectionProps) {
                 decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
-              <div className="grid grid-cols-3 border-t border-white/[0.08] bg-[#19151b]/95 p-4 text-center">
+              <div className="grid grid-cols-3 border-t border-white/[0.08] bg-[#19151b]/95 p-3 text-center sm:p-4">
                 <div>
-                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Space</p>
-                  <p className="mt-0.5 font-display text-xl font-semibold text-[#fd8019]">
+                  <p className="text-[10px] uppercase tracking-wider text-[#a69f95] sm:text-[11px]">Space</p>
+                  <p className="mt-0.5 font-display text-base font-semibold text-[#fd8019] sm:text-xl">
                     {BANQUET_DETAILS.area}
                   </p>
                 </div>
-                <div className="border-x border-white/[0.07]">
-                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Capacity</p>
-                  <p className="mt-0.5 font-display text-xl font-semibold text-[#f4efe6]">
+                <div className="border-x border-white/[0.07] px-1">
+                  <p className="text-[10px] uppercase tracking-wider text-[#a69f95] sm:text-[11px]">Capacity</p>
+                  <p className="mt-0.5 font-display text-base font-semibold text-[#f4efe6] sm:text-xl">
                     {BANQUET_DETAILS.capacity}
                   </p>
                 </div>
                 <div>
-                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Comfort</p>
-                  <p className="mt-0.5 font-display text-xl font-semibold text-[#f4efe6]">
+                  <p className="text-[10px] uppercase tracking-wider text-[#a69f95] sm:text-[11px]">Comfort</p>
+                  <p className="mt-0.5 font-display text-base font-semibold text-[#f4efe6] sm:text-xl">
                     Full AC
                   </p>
                 </div>
@@ -96,18 +96,18 @@ export function BanquetSection({ onOpenBooking }: BanquetSectionProps) {
               </div>
             </div>
 
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
               <button
                 type="button"
                 onClick={() => onOpenBooking('banquet')}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#fd8019] px-6 py-3.5 text-sm font-semibold text-[#141116] transition hover:bg-[#ff9a42]"
+                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#fd8019] px-6 py-3.5 text-sm font-semibold text-[#141116] transition hover:bg-[#ff9a42] sm:w-auto"
               >
                 <CalendarHeart className="h-4 w-4" aria-hidden="true" />
                 <span>Request Banquet Quote on WhatsApp</span>
               </button>
               <a
                 href="tel:+917260023549"
-                className="inline-flex items-center rounded-full border border-white/15 px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-[#f4efe6] transition hover:border-[#fd8019]/50 hover:text-[#fd8019]"
+                className="inline-flex w-full items-center justify-center rounded-full border border-white/15 px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-[#f4efe6] transition hover:border-[#fd8019]/50 hover:text-[#fd8019] sm:w-auto"
               >
                 Events Desk: +91 72600 23549
               </a>

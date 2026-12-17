@@ -90,14 +90,14 @@ export default function BookingModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/75 p-0 backdrop-blur-sm sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="booking-modal-title"
       onClick={onClose}
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-[#fd8019]/30 bg-[#19151b] p-6 shadow-2xl sm:p-7"
+        className="relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border border-[#fd8019]/30 bg-[#19151b] p-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] shadow-2xl sm:rounded-3xl sm:p-7"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
@@ -168,7 +168,7 @@ export default function BookingModal({
                 value={guestName}
                 onChange={(e) => setGuestName(e.target.value)}
                 placeholder="e.g., Aarav Singh"
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
             </label>
             <label className="block">
@@ -178,7 +178,7 @@ export default function BookingModal({
                 value={guestPhone}
                 onChange={(e) => setGuestPhone(e.target.value)}
                 placeholder="+91 ..."
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
             </label>
           </div>
@@ -190,7 +190,7 @@ export default function BookingModal({
                 <select
                   value={seatingArea}
                   onChange={(e) => setSeatingArea(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
                 >
                   <option>Pie of Sky Rooftop Lounge</option>
                   <option>Indoor Family Restaurant</option>
@@ -204,7 +204,7 @@ export default function BookingModal({
                   value={timeSlot}
                   onChange={(e) => setTimeSlot(e.target.value)}
                   placeholder="7:30 PM"
-                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
                 />
               </label>
             </div>
@@ -217,7 +217,7 @@ export default function BookingModal({
                 <select
                   value={roomType}
                   onChange={(e) => setRoomType(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
                 >
                   {ROOM_CATEGORIES.map((room) => (
                     <option key={room.id} value={room.name}>
@@ -234,7 +234,7 @@ export default function BookingModal({
                   max={30}
                   value={nights}
                   onChange={(e) => setNights(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
                 />
               </label>
             </div>
@@ -246,7 +246,7 @@ export default function BookingModal({
               <select
                 value={occasion}
                 onChange={(e) => setOccasion(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               >
                 <option>Birthday Party</option>
                 <option>Anniversary Celebration</option>
@@ -266,7 +266,7 @@ export default function BookingModal({
                 type="date"
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
             </label>
             <label className="block">
@@ -279,7 +279,7 @@ export default function BookingModal({
                 max={tab === 'banquet' ? 80 : 25}
                 value={guests}
                 onChange={(e) => setGuests(e.target.value)}
-                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-sm text-[#f4efe6] focus:border-[#fd8019] focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2.5 text-base text-[#f4efe6] focus:border-[#fd8019] focus:outline-none sm:text-sm"
               />
             </label>
           </div>
@@ -295,7 +295,7 @@ export default function BookingModal({
                   ? 'e.g., Veg + Non-Veg buffet setup, cake table...'
                   : 'e.g., Corner rooftop table, extra bed request...'
               }
-              className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2 text-sm text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-white/10 bg-[#141116] px-3.5 py-2 text-base text-[#f4efe6] placeholder:text-[#6f6960] focus:border-[#fd8019] focus:outline-none sm:text-sm"
             />
           </label>
 
