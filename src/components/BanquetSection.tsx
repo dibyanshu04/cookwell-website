@@ -1,4 +1,12 @@
-import { CalendarHeart, CheckCircle2, PartyPopper, Users } from 'lucide-react';
+import { useState } from 'react';
+import {
+  CalendarHeart,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  PartyPopper,
+  Users,
+} from 'lucide-react';
 import { BANQUET_DETAILS } from '../data/hotelData';
 import type { BookingTab } from './BookingModal';
 
@@ -6,22 +14,90 @@ interface BanquetSectionProps {
   onOpenBooking: (tab?: BookingTab) => void;
 }
 
+const BANQUET_SLIDES = [
+  {
+    src: '/images/banquet-interior.webp',
+    alt: 'Cookwell 1,200 sq. ft. air-conditioned indoor banquet hall with recessed lighting and plush seating',
+    label: '1,200 sq. ft. AC Indoor Banquet Hall',
+  },
+  {
+    src: '/images/banquet-buffet.webp',
+    alt: 'Customizable in-house multi-cuisine buffet setup for Cookwell banquet events',
+    label: 'In-House Multi-Cuisine Buffet Setup',
+  },
+];
+
 export function BanquetSection({ onOpenBooking }: BanquetSectionProps) {
+  const [slideIndex, setSlideIndex] = useState(0);
+  const currentSlide = BANQUET_SLIDES[slideIndex];
+
+  const prevSlide = () =>
+    setSlideIndex((prev) => (prev - 1 + BANQUET_SLIDES.length) % BANQUET_SLIDES.length);
+  const nextSlide = () =>
+    setSlideIndex((prev) => (prev + 1) % BANQUET_SLIDES.length);
+
   return (
     <section id="banquet" className="border-b border-white/[0.06] bg-[#141116] py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-[#1d191e]">
-              <img
-                src={BANQUET_DETAILS.image}
-                alt={BANQUET_DETAILS.imageAlt}
-                width={960}
-                height={720}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[4/3] w-full object-cover"
-              />
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#141116]">
+                <img
+                  src={currentSlide.src}
+                  alt={currentSlide.alt}
+                  width={960}
+                  height={720}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500"
+                />
+                <div
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#141116]/90 to-transparent"
+                  aria-hidden="true"
+                />
+
+                {/* Slide Label */}
+                <span className="absolute bottom-3 left-3 rounded-full border border-[#fd8019]/45 bg-[#141116]/85 px-3 py-1 text-[11px] font-medium text-[#ffb978] backdrop-blur-sm sm:bottom-4 sm:left-4">
+                  {currentSlide.label}
+                </span>
+
+                {/* Carousel Controls */}
+                <div className="absolute bottom-3 right-3 flex items-center gap-1.5 sm:bottom-4 sm:right-4">
+                  <button
+                    type="button"
+                    onClick={prevSlide}
+                    aria-label="Previous banquet photo"
+                    className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/20 bg-[#141116]/80 text-[#f6f1ea] backdrop-blur-sm transition hover:border-[#fd8019] hover:text-[#fd8019]"
+                  >
+                    <ChevronLeft className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={nextSlide}
+                    aria-label="Next banquet photo"
+                    className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/20 bg-[#141116]/80 text-[#f6f1ea] backdrop-blur-sm transition hover:border-[#fd8019] hover:text-[#fd8019]"
+                  >
+                    <ChevronRight className="h-4 w-4" />
+                  </button>
+                </div>
+
+                {/* Dot Indicators */}
+                <div className="absolute left-3 top-3 flex gap-1.5 sm:left-4 sm:top-4">
+                  {BANQUET_SLIDES.map((slide, idx) => (
+                    <button
+                      key={slide.src}
+                      type="button"
+                      onClick={() => setSlideIndex(idx)}
+                      aria-label={`View ${slide.label}`}
+                      className={`h-2 cursor-pointer rounded-full transition-all ${
+                        idx === slideIndex ? 'w-6 bg-[#fd8019]' : 'w-2 bg-white/40 hover:bg-white/70'
+                      }`}
+                    />
+                  ))}
+                </div>
+              </div>
+
               <div className="grid grid-cols-3 border-t border-white/[0.08] bg-[#19151b]/95 p-3 text-center sm:p-4">
                 <div>
                   <p className="text-[10px] uppercase tracking-wider text-[#a69f95] sm:text-[11px]">Space</p>

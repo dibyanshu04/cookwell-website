@@ -60,8 +60,8 @@ export function LoungeShowcase({ onOpenBooking }: LoungeShowcaseProps) {
           <article className="group overflow-hidden rounded-3xl border border-white/[0.08] bg-[#1d191e]">
             <div className="relative aspect-[4/3] overflow-hidden bg-[#141116]">
               <img
-                src="/images/dining-hall.webp"
-                alt="Cookwell multi-cuisine indoor family dining hall in Simlia, Ratu, Ranchi"
+                src="/images/multi-cuisine.webp"
+                alt="Cookwell multi-cuisine family dining spread in Simlia, Ratu, Ranchi"
                 width={960}
                 height={720}
                 loading="lazy"
