@@ -1,0 +1,120 @@
+import { CalendarHeart, CheckCircle2, PartyPopper, Users } from 'lucide-react';
+import { BANQUET_DETAILS } from '../data/hotelData';
+import type { BookingTab } from './BookingModal';
+
+interface BanquetSectionProps {
+  onOpenBooking: (tab?: BookingTab) => void;
+}
+
+export function BanquetSection({ onOpenBooking }: BanquetSectionProps) {
+  return (
+    <section id="banquet" className="border-b border-white/[0.06] bg-[#141116] py-16 sm:py-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-6">
+            <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-[#1d191e]">
+              <img
+                src={BANQUET_DETAILS.image}
+                alt={BANQUET_DETAILS.imageAlt}
+                width={960}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                className="aspect-[4/3] w-full object-cover"
+              />
+              <div className="grid grid-cols-3 border-t border-white/[0.08] bg-[#19151b]/95 p-4 text-center">
+                <div>
+                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Space</p>
+                  <p className="mt-0.5 font-display text-xl font-semibold text-[#fd8019]">
+                    {BANQUET_DETAILS.area}
+                  </p>
+                </div>
+                <div className="border-x border-white/[0.07]">
+                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Capacity</p>
+                  <p className="mt-0.5 font-display text-xl font-semibold text-[#f4efe6]">
+                    {BANQUET_DETAILS.capacity}
+                  </p>
+                </div>
+                <div>
+                  <p className="text-[11px] uppercase tracking-wider text-[#a69f95]">Comfort</p>
+                  <p className="mt-0.5 font-display text-xl font-semibold text-[#f4efe6]">
+                    Full AC
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="lg:col-span-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#fd8019]">
+              Indoor Banquet Hall &amp; Celebrations
+            </p>
+            <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#f8f3eb] sm:text-4xl lg:text-5xl">
+              Intimate Gatherings, Receptions &amp; Corporate Hosting
+            </h2>
+            <p className="mt-4 text-sm leading-relaxed text-[#b7afa4] sm:text-base">
+              Host up to 80 guests inside our fully air-conditioned 1,200 sq. ft. indoor
+              banquet hall — complete with customizable multi-cuisine catering, tailored
+              buffet setups, and overnight suites right upstairs for out-of-town family.
+            </p>
+
+            <div className="mt-7 grid gap-6 sm:grid-cols-2">
+              <div className="rounded-2xl border border-white/[0.07] bg-[#1d191e] p-5">
+                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#fd8019]">
+                  <Users className="h-4 w-4" aria-hidden="true" />
+                  <span>Occasions Hosted</span>
+                </div>
+                <ul className="mt-3.5 space-y-2 text-xs text-[#dfd8cd]">
+                  {BANQUET_DETAILS.occasions.map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <CheckCircle2
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#fd8019]"
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="rounded-2xl border border-white/[0.07] bg-[#1d191e] p-5">
+                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#fd8019]">
+                  <PartyPopper className="h-4 w-4" aria-hidden="true" />
+                  <span>Catering &amp; Event Nights</span>
+                </div>
+                <ul className="mt-3.5 space-y-2 text-xs text-[#dfd8cd]">
+                  {BANQUET_DETAILS.services.map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <CheckCircle2
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#fd8019]"
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="mt-7 flex flex-wrap items-center gap-3.5">
+              <button
+                type="button"
+                onClick={() => onOpenBooking('banquet')}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#fd8019] px-6 py-3.5 text-sm font-semibold text-[#141116] transition hover:bg-[#ff9a42]"
+              >
+                <CalendarHeart className="h-4 w-4" aria-hidden="true" />
+                <span>Request Banquet Quote on WhatsApp</span>
+              </button>
+              <a
+                href="tel:+917260023549"
+                className="inline-flex items-center rounded-full border border-white/15 px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-[#f4efe6] transition hover:border-[#fd8019]/50 hover:text-[#fd8019]"
+              >
+                Events Desk: +91 72600 23549
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

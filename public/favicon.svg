@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1d191e"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" stroke="#fd8019" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M18 22L24 14L32 20L40 14L46 22L43 27H21L18 22Z" fill="#fd8019"/>
+  <text x="32" y="47" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="20" fill="#fd8019" letter-spacing="1">HC</text>
+</svg>
