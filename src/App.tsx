@@ -3,6 +3,7 @@ import { MessageCircle, Phone } from 'lucide-react';
 import { BanquetSection } from './components/BanquetSection';
 import type { BookingTab } from './components/BookingModal';
 import { ContactFooter } from './components/ContactFooter';
+import { FaqSection } from './components/FaqSection';
 import { GallerySection } from './components/GallerySection';
 import { HeroSection } from './components/HeroSection';
 import { LoungeShowcase } from './components/LoungeShowcase';
@@ -37,6 +38,7 @@ export function App() {
         <MenuSection onOpenBooking={(tab) => openBooking(tab)} />
         <RoomsSection onOpenBooking={(tab, room) => openBooking(tab, room)} />
         <BanquetSection onOpenBooking={(tab) => openBooking(tab)} />
+        <FaqSection />
       </main>
 
       <ContactFooter onOpenBooking={(tab) => openBooking(tab)} />
